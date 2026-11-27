@@ -2,8 +2,6 @@
 
 **Estudiant de Desenvolupament d’Aplicacions Multiplataforma (DAM)** · La Salle Gràcia, Barcelona
 
-Busco pràctiques intensives de desenvolupament de programari per aplicar el que aprenc i guanyar experiència treballant en equip.
-
 ## Llenguatges que estic aprenent
 
 Estic al començament del DAM i ara mateix estic consolidant els fonaments de Java. Les icones mostren els llenguatges que aniré aprenent al llarg del cicle, inclosos els que encara tinc pendents de descobrir.
@@ -17,13 +15,13 @@ Estic al començament del DAM i ara mateix estic consolidant els fonaments de Ja
 <details>
 <summary>English</summary>
 
-I’m a Multiplatform Application Development student at La Salle Gràcia in Barcelona, looking for an intensive software development internship. I’m currently building my Java fundamentals. The badges show the languages I’ll learn throughout the programme, including some I haven’t studied yet.
+I’m a Multiplatform Application Development student at La Salle Gràcia in Barcelona. I’m currently building my Java fundamentals. The badges show the languages I’ll learn throughout the programme, including some I haven’t studied yet.
 
 </details>
 
 <details>
 <summary>Español</summary>
 
-Estudio Desarrollo de Aplicaciones Multiplataforma en La Salle Gràcia, en Barcelona, y busco prácticas intensivas de desarrollo de software. Ahora estoy afianzando los fundamentos de Java. Las insignias muestran los lenguajes que iré aprendiendo a lo largo del ciclo, incluidos algunos que todavía no he estudiado.
+Estudio Desarrollo de Aplicaciones Multiplataforma en La Salle Gràcia, en Barcelona. Ahora estoy afianzando los fundamentos de Java. Las insignias muestran los lenguajes que iré aprendiendo a lo largo del ciclo, incluidos algunos que todavía no he estudiado.
 
 </details>
